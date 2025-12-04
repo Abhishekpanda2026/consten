@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1763830606278,
+    "timestamp": "2025-11-22T16:56:46.278Z",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "phone": "+1234567890",
+    "company": "Test Company",
+    "message": "This is a test submission to verify the admin dashboard is working correctly."
+  },
+  {
+    "id": 1763830813758,
+    "timestamp": "2025-11-22T17:00:13.758Z",
+    "name": "hi",
+    "email": "huhu@ggg.bnkm",
+    "phone": "76555556676",
+    "company": "6567888hgyfy",
+    "message": "gvfy"
+  },
+  {
+    "id": 1763830842677,
+    "timestamp": "2025-11-22T17:00:42.677Z",
+    "name": "rtrg",
+    "email": "huhu@ggg.bnkm",
+    "phone": "76555556676",
+    "company": "6567888hgyfy",
+    "message": "gvfy"
+  },
+  {
+    "id": 1763832033390,
+    "timestamp": "2025-11-22T17:20:33.390Z",
+    "name": "Abhishek",
+    "email": "ndhhh@sdssd.sock",
+    "phone": "7277829922",
+    "company": "hsjygj",
+    "message": "mhmhbjvh"
+  },
+  {
+    "id": 1763832054009,
+    "timestamp": "2025-11-22T17:20:54.009Z",
+    "name": "Abhishek",
+    "email": "ndhhh@sdssd.sock",
+    "phone": "7277829922",
+    "company": "hsjygj",
+    "message": "mhmhbjvh"
+  },
+  {
+    "id": 1763832115977,
+    "timestamp": "2025-11-22T17:21:55.977Z",
+    "name": "Abhishek",
+    "email": "ndhhh@sdssd.sock",
+    "phone": "7277829922",
+    "company": "hsjygj",
+    "message": "mhmhbjvh"
+  },
+  {
+    "id": 1763832679179,
+    "timestamp": "2025-11-22T17:31:19.179Z",
+    "name": "rgrg",
+    "email": "fef@ffg.vmm",
+    "phone": "54545",
+    "company": "fegfefe",
+    "message": "rgerge"
+  },
+  {
+    "id": 1763833467287,
+    "timestamp": "2025-11-22T17:44:27.287Z",
+    "name": "santanu",
+    "email": "fef@ffg.vmm",
+    "phone": "54545",
+    "company": "fegfefe",
+    "message": "rgerge"
+  },
+  {
+    "id": 1763833593280,
+    "timestamp": "2025-11-22T17:46:33.280Z",
+    "name": "santanu",
+    "email": "fef@ffg.vmm",
+    "phone": "54545",
+    "company": "fegfefe",
+    "message": "rgerge"
+  },
+  {
+    "id": 1763834223270,
+    "timestamp": "2025-11-22T17:57:03.270Z",
+    "name": "kdjk",
+    "email": "jdjnh@hhjs.cjhj",
+    "phone": "763677828",
+    "company": "7hebjgjk",
+    "message": "jkjwh"
+  },
+  {
+    "id": 1763834305112,
+    "timestamp": "2025-11-22T17:58:25.112Z",
+    "name": "kdjk",
+    "email": "jdjnh@hhjs.cjhj",
+    "phone": "763677828",
+    "company": "7hebjgjk",
+    "message": "jkjwh"
+  },
+  {
+    "id": 1763834310560,
+    "timestamp": "2025-11-22T17:58:30.560Z",
+    "name": "kdjk",
+    "email": "jdjnh@hhjs.cjhj",
+    "phone": "763677828",
+    "company": "7hebjgjk",
+    "message": "jkjwh"
+  }
+]

@@ -1,0 +1,14 @@
+USAGE INSTRUCTIONS:
+
+1. Save the StatsSection.jsx file in your components directory.
+
+2. Import the component in your Next.js page (e.g., pages/index.js):
+   import StatsSection from '../components/StatsSection';
+
+3. Use the component in your JSX where you want it to appear (below the AboutIntroSection):
+   <StatsSection />
+
+4. Make sure your project has Tailwind CSS properly configured.
+
+This component uses only Tailwind CSS classes and requires no additional CSS files.
+The numbers will automatically animate when the component is loaded.

@@ -1,0 +1,13 @@
+INTEGRATION INSTRUCTIONS:
+
+1. Save the AboutIntroSection.jsx file in your components directory.
+
+2. Import the component in your Next.js page (e.g., pages/index.js):
+   import AboutIntroSection from '../components/AboutIntroSection';
+
+3. Use the component in your JSX where you want it to appear (typically above the "What We Do" section):
+   <AboutIntroSection />
+
+4. Make sure your project has Tailwind CSS properly configured.
+
+This component uses only Tailwind CSS classes and requires no additional CSS files.
